@@ -5,12 +5,10 @@ Modern Car Rental Mobile Application built with Flutter, Firebase & REST API
 </p>
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
 <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-
 </p>
 
 ---
@@ -23,7 +21,9 @@ Modern Car Rental Mobile Application built with Flutter, Firebase & REST API
 
 # 📱 Overview
 
-Car Rental Platform is a modern Flutter application that enables users to browse cars, view detailed information, manage their cart, and enjoy a clean and responsive user experience.
+Car Rental Platform is a modern Flutter application that enables users to browse available vehicles, explore detailed information, manage bookings, and enjoy a smooth and responsive user experience.
+
+The application is developed using Flutter with Firebase integration and follows modern UI principles for performance and scalability.
 
 ---
 
@@ -31,22 +31,24 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 - 🔐 Firebase Authentication
 - 🚘 Browse Cars
+- 🔍 Search Cars
 - 📄 Car Details
 - 🛒 Shopping Cart
+- 📅 Booking System
 - 👤 User Profile
 - ☁️ Cloud Firestore
-- 📱 Responsive UI
 - ⚡ Fast Performance
-- 🎨 Modern UI
+- 🎨 Modern Dark UI
 
 ---
+
 # 📸 Application Screens
 
 <table align="center">
 
 <tr>
 
-<td align="center" width="33%">
+<td align="center">
 
 ### 🚀 Splash
 
@@ -54,7 +56,7 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 </td>
 
-<td align="center" width="33%">
+<td align="center">
 
 ### 🔐 Login
 
@@ -62,7 +64,7 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 </td>
 
-<td align="center" width="33%">
+<td align="center">
 
 ### 🏠 Home
 
@@ -74,15 +76,15 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 <tr>
 
-<td align="center" width="50%">
+<td align="center">
 
-### 🚘 Car Details
+### 🚘 Details
 
 <img src="details.png" width="180"/>
 
 </td>
 
-<td align="center" width="50%">
+<td align="center">
 
 ### 🛒 Cart
 
@@ -90,11 +92,20 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 </td>
 
-<td></td>
+<td align="center">
+
+### 🚗 Banner
+
+<img src="car-rental.png" width="180"/>
+
+</td>
 
 </tr>
 
 </table>
+
+---
+
 # 🛠️ Tech Stack
 
 <p align="center">
@@ -109,12 +120,12 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 
 ```text
 lib/
-├── models
-├── services
-├── screens
-├── widgets
-├── providers
-├── utils
+├── models/
+├── services/
+├── screens/
+├── widgets/
+├── providers/
+├── utils/
 └── main.dart
 ```
 
@@ -128,13 +139,19 @@ lib/
 git clone https://github.com/marioooo00/car-rental-platform.git
 ```
 
+### Navigate to Project
+
+```bash
+cd car-rental-platform
+```
+
 ### Install Packages
 
 ```bash
 flutter pub get
 ```
 
-### Run Application
+### Run App
 
 ```bash
 flutter run
@@ -145,14 +162,18 @@ flutter run
 # 🎯 Future Improvements
 
 - 💳 Online Payment
-- 📅 Booking Calendar
-- ⭐ Reviews & Ratings
-- 🔔 Push Notifications
 - 📍 Google Maps Integration
+- 🔔 Push Notifications
+- ⭐ Reviews & Ratings
+- 🌙 Dark / Light Theme
+- ❤️ Wishlist
+- 📅 Booking History
 
 ---
 
 # 👨‍💻 Developer
+
+<p align="center">
 
 **Mario Romany**
 
@@ -160,13 +181,10 @@ Flutter Developer
 
 📧 marioromany645@gmail.com
 
-🔗 LinkedIn
+<a href="https://github.com/marioooo00">GitHub</a> •
+<a href="https://www.linkedin.com/in/mario-romany-865669299">LinkedIn</a>
 
-https://www.linkedin.com/in/mario-romany-865669299
-
-🐙 GitHub
-
-https://github.com/marioooo00
+</p>
 
 ---
 
@@ -174,6 +192,6 @@ https://github.com/marioooo00
 
 ### ⭐ If you like this project, don't forget to leave a Star ⭐
 
-Made with ❤️ using Flutter
+Made with ❤️ by Mario Romany
 
 </div>
