@@ -7,11 +7,8 @@ Modern Car Rental Mobile Application built with Flutter, Firebase & REST API
 <p align="center">
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
 <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
 
 </p>
@@ -26,88 +23,63 @@ Modern Car Rental Mobile Application built with Flutter, Firebase & REST API
 
 # 📱 Overview
 
-Car Rental Platform is a modern Flutter application that allows users to browse available cars, view detailed information, manage their cart, and enjoy a clean, responsive user experience.
-
-The application is built using Flutter with Firebase integration and follows modern UI principles for smooth performance and scalability.
+Car Rental Platform is a modern Flutter application that enables users to browse cars, view detailed information, manage their cart, and enjoy a clean and responsive user experience.
 
 ---
 
 # ✨ Features
 
 - 🔐 Firebase Authentication
-- 🚘 Browse Available Cars
+- 🚘 Browse Cars
 - 📄 Car Details
 - 🛒 Shopping Cart
-- ❤️ Favorites
 - 👤 User Profile
 - ☁️ Cloud Firestore
 - 📱 Responsive UI
 - ⚡ Fast Performance
-- 🎨 Modern Dark Theme
+- 🎨 Modern UI
 
 ---
 
 # 📸 Application Screens
 
-<table>
+## 🚀 Splash Screen
 
-<tr>
+<p align="center">
+<img src="splash.png" width="220">
+</p>
 
-<td align="center">
+---
 
-### 🚀 Splash
+## 🔐 Login Screen
 
-<img src="splash.png" width="180">
+<p align="center">
+<img src="login.png" width="220">
+</p>
 
-</td>
+---
 
-<td align="center">
+## 🏠 Home Screen
 
-### 🔐 Login
+<p align="center">
+<img src="home.png" width="220">
+</p>
 
-<img src="login.png" width="180">
+---
 
-</td>
+## 🚘 Car Details
 
-<td align="center">
+<p align="center">
+<img src="details.png" width="220">
+</p>
 
-### 🏠 Home
+---
 
-<img src="home.png" width="180">
+## 🛒 Cart Screen
 
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-### 🚘 Car Details
-
-<img src="details.png" width="180">
-
-</td>
-
-<td align="center">
-
-### 🛒 Cart
-
-<img src="cart.png" width="180">
-
-</td>
-
-<td align="center">
-
-### ❤️ Modern UI
-
-<img src="car-rental.png" width="180">
-
-</td>
-
-</tr>
-
-</table>
+<p align="center">
+<img src="cart.png" width="220">
+</p>
 
 ---
 
@@ -125,13 +97,12 @@ The application is built using Flutter with Firebase integration and follows mod
 
 ```text
 lib/
-│
-├── models/
-├── services/
-├── screens/
-├── widgets/
-├── providers/
-├── utils/
+├── models
+├── services
+├── screens
+├── widgets
+├── providers
+├── utils
 └── main.dart
 ```
 
@@ -145,13 +116,7 @@ lib/
 git clone https://github.com/marioooo00/car-rental-platform.git
 ```
 
-### Open Project
-
-```bash
-cd car-rental-platform
-```
-
-### Install Dependencies
+### Install Packages
 
 ```bash
 flutter pub get
@@ -168,11 +133,10 @@ flutter run
 # 🎯 Future Improvements
 
 - 💳 Online Payment
-- 📅 Car Booking Calendar
-- 🔔 Push Notifications
+- 📅 Booking Calendar
 - ⭐ Reviews & Ratings
+- 🔔 Push Notifications
 - 📍 Google Maps Integration
-- ❤️ Wishlist Synchronization
 
 ---
 
