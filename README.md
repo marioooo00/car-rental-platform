@@ -40,49 +40,61 @@ Car Rental Platform is a modern Flutter application that enables users to browse
 - 🎨 Modern UI
 
 ---
-
 # 📸 Application Screens
 
-## 🚀 Splash Screen
+<table align="center">
 
-<p align="center">
-<img src="splash.png" width="220">
-</p>
+<tr>
 
----
+<td align="center" width="33%">
 
-## 🔐 Login Screen
+### 🚀 Splash
 
-<p align="center">
-<img src="login.png" width="220">
-</p>
+<img src="splash.png" width="180"/>
 
----
+</td>
 
-## 🏠 Home Screen
+<td align="center" width="33%">
 
-<p align="center">
-<img src="home.png" width="220">
-</p>
+### 🔐 Login
 
----
+<img src="login.png" width="180"/>
 
-## 🚘 Car Details
+</td>
 
-<p align="center">
-<img src="details.png" width="220">
-</p>
+<td align="center" width="33%">
 
----
+### 🏠 Home
 
-## 🛒 Cart Screen
+<img src="home.png" width="180"/>
 
-<p align="center">
-<img src="cart.png" width="220">
-</p>
+</td>
 
----
+</tr>
 
+<tr>
+
+<td align="center" width="50%">
+
+### 🚘 Car Details
+
+<img src="details.png" width="180"/>
+
+</td>
+
+<td align="center" width="50%">
+
+### 🛒 Cart
+
+<img src="cart.png" width="180"/>
+
+</td>
+
+<td></td>
+
+</tr>
+
+</table>
 # 🛠️ Tech Stack
 
 <p align="center">
